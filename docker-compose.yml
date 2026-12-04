@@ -5,8 +5,6 @@ services:
     restart: unless-stopped
     networks:
       - edge-proxy
-    labels:
-      - "com.centurylinklabs.watchtower.enable=true"
 
 networks:
   edge-proxy:
